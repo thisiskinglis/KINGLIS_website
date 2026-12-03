@@ -3,241 +3,76 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KINGLIS — Art-Based Psychosocial Wellness Programme</title>
-<meta name="description" content="KINGLIS Confidential School Proposal Ballito & KwaDukuza Grades 1-7. Six-week craft-based programme. R2,250 per learner. Emotional literacy, calming skills, resilience.">
-<link rel="canonical" href="https://thisiskinglis.com/">
-<meta name="theme-color" content="#F5F1EA">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<title>KINGLIS — Organisational Intelligence & Strategic Business Diagnosis</title>
+<meta name="description" content="KINGLIS — Organisational Intelligence. Seeing what is happening. Understanding why. Determining what needs to change. Understanding precedes change.">
 <style>
-:root{
-  --ground:#F1F0EB;
-  --ground-alt:#E8E6E1;
-  --ink:#1E1B18;
-  --ink-soft:#4A4640;
-  --accent:#6E3A2E;
-  --line:rgba(30,27,24,0.12);
-  --display:'Source Serif 4', Georgia, serif;
-  --sans:'Inter', sans-serif;
-  --container:1100px;
-  --gutter:clamp(24px,5vw,64px);
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-h1,h2,h3{font-family:var(--display);line-height:1.15;letter-spacing:-0.02em}
-.topbar{position:sticky;top:0;z-index:20;background:rgba(241,240,235,0.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.topbar-inner{max-width:var(--container);margin:0 auto;padding:16px var(--gutter);display:flex;justify-content:space-between;align-items:center}
-.nav{display:flex;gap:28px;font-size:11px;letter-spacing:2px;text-transform:uppercase}
-.wrap{max-width:var(--container);margin:0 auto;padding:clamp(48px,8vw,96px) var(--gutter)}
-.label{font-size:10px;letter-spacing:2.2px;text-transform:uppercase;color:var(--accent);margin-bottom:12px;display:block}
-.hero h1{font-size:clamp(36px,5vw,56px);max-width:18ch;margin:0 0 16px}
-.hero p{font-size:18px;color:var(--ink-soft);max-width:60ch}
-.card{background:#fff;border:1px solid var(--line);padding:32px;margin:40px 0}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-@media(max-width:800px){.grid{grid-template-columns:1fr}}
-.table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px}
-.table th{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;text-align:left;padding:12px;border-bottom:1px solid var(--line);color:var(--ink-soft)}
-.table td{padding:16px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-.bullet{padding-left:18px}
-.bullet li{margin-bottom:10px}
-.btn{display:inline-block;border:1px solid var(--ink);padding:14px 24px;font-size:12px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;margin-top:16px}
-.divider{height:1px;background:var(--line);margin:64px 0}
-.small{font-size:12px;color:var(--ink-soft)}
+:root{--ink:#111827;--muted:#5b6472;--line:#e5e7eb;--bg:#ffffff;--bg2:#f8f7f4;--accent:#1a3a2f;--accent2:#c8a86a;--radius:18px}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:16px}
+.logo{font-weight:900;letter-spacing:.22em;font-size:22px}.logo small{display:block;font-size:10px;letter-spacing:.18em;color:var(--muted);font-weight:600}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--accent)}
+.btn.outline{background:#fff;color:var(--ink);border-color:var(--line)}
+.hero{padding:64px 0 36px}.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--accent);font-weight:800}
+h1{font-size:clamp(38px,6vw,68px);line-height:.98;letter-spacing:-.04em;margin:14px 0 16px}h2{font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px}h3{font-size:20px;margin:22px 0 8px}p{color:#2b3440} .lead{font-size:19px;max-width:760px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff}.card h3{margin-top:0}.card p{font-size:15px}
+section{padding:56px 0;border-top:1px solid var(--line)}section.alt{background:var(--bg2)}
+.num{font-size:12px;letter-spacing:.16em;font-weight:800;color:var(--accent)} .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700;background:#fff}
+.kicker{font-size:28px;line-height:1.2;font-weight:800;letter-spacing:-.02em}
+ul{padding-left:20px}li{margin:6px 0}
+.step{padding:22px;border-top:2px solid var(--ink)}
+form{display:grid;gap:12px;max-width:720px}input,textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;font:inherit}label{font-weight:700;font-size:14px}
+footer{padding:48px 0 30px;border-top:1px solid var(--line);text-align:center}
+@media(max-width:760px){.g2,.g3{grid-template-columns:1fr}nav{display:none}.hero{padding-top:36px}}
 </style>
 </head>
 <body>
-<div class="topbar">
-  <div class="topbar-inner">
-    <a href="/"><b>KINGLIS</b></a>
-    <div class="nav">
-      <a href="#short">Proposal</a>
-      <a href="#gain">Benefits</a>
-      <a href="#weeks">Six Weeks</a>
-      <a href="#investment">Investment</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </div>
-</div>
+<header><div class="wrap nav"><div class="logo">KINGLIS<small>ORGANISATIONAL INTELLIGENCE</small></div><nav><a href="#home">Home</a><a href="#what-we-do">What We Do</a><a href="#approach">Our Approach</a><a href="#engagements">Engagements</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">Discuss a Challenge</a></div></header>
+<main>
+<section id="home" style="border-top:0"><div class="wrap hero"><p class="eyebrow">KINGLIS · Organisational Intelligence &amp; Strategic Business Diagnosis</p><h1>Something doesn't<br>make sense?<br><span style="color:var(--accent)">Bring it to us.</span></h1><p class="lead"><strong>Understanding precedes change.</strong></p><p class="lead">We investigate what is happening inside organisations, identify what is producing the problem, and determine what needs to change. Sometimes the problem is obvious. The cause isn't.</p><p>A business may be experiencing persistent operational difficulties, declining performance, internal friction, stalled growth or decisions that never seem to produce the intended results. The immediate explanation may sound convincing. The solutions may even appear obvious. But what if the problem is somewhere else entirely?</p><p>A people problem may actually be structural. An operational failure may originate in unclear authority. A performance issue may be the consequence of competing priorities, broken dependencies or decisions made much earlier.</p><p><strong>KINGLIS looks beyond the visible problem.</strong> We examine how the organisation actually functions: its people, structures, processes, relationships, decision-making, incentives and operating conditions. We establish what is happening, why it is happening and what needs to change.</p><p>Not assumptions. Not surface-level recommendations. An informed understanding of the organisation and the conditions shaping its performance.</p><p><a class="btn" href="#contact">Discuss an Organisational Challenge</a> <a class="btn outline" href="#what-we-do">Explore What We Do</a></p></div></section>
 
-<div class="wrap">
-  <!-- HEADER -->
-  <span class="label">KINGLIS: Art-Based Psychosocial Wellness Programme for Learners</span>
-  <span class="label" style="color:var(--ink-soft)">Confidential School Proposal | Ballito & KwaDukuza | Grades 1-7</span>
-  <div class="hero">
-    <h1>Art-Based Psychosocial Wellness for Learners.</h1>
-    <p>Prepared by Kaylee-Jane Inglis, Founder, KINGLIS</p>
-  </div>
+<section><div class="wrap"><h2>THE PROBLEM ISN'T ALWAYS WHERE YOU THINK IT IS.</h2><div class="grid g2"><div><p>Organisations frequently attempt to solve problems at the level where they become visible.</p><ul><li>A department underperforms, so management replaces its people.</li><li>Communication breaks down, so another reporting process is introduced.</li><li>Growth stalls, so more sales activity is demanded.</li><li>Decisions aren't implemented, so additional oversight is imposed.</li></ul></div><div><p>Sometimes these interventions are appropriate. Sometimes they reinforce the very conditions producing the problem.</p><p>KINGLIS investigates the relationship between the visible outcome and the underlying organisational conditions. Because correcting a symptom without understanding its cause can create another problem somewhere else.</p></div></div></div></section>
 
-  <!-- SHORT VERSION -->
-  <div id="short" class="card">
-    <span class="label">The Short Version —</span>
-    <h2>A six-week craft-based programme that gives learners practical tools to name feelings, settle their bodies and cope in class, run on your campus with all materials supplied and minimal workload for staff.</h2>
-    <ul class="bullet">
-      <li><b>Safety first:</b> a named safeguarding contact, supervision and a referral pathway are agreed in writing before the first session.</li>
-      <li><b>Who:</b> Grades 1-3 and Grades 4-7, in separate groups of 8 to 10 learners.</li>
-      <li><b>What:</b> 6 weekly sessions of 45-60 minutes, fitted to your timetable.</li>
-      <li><b>Where:</b> Your campus, during school hours or aftercare</li>
-      <li><b>Start:</b> One pilot group in Term 1 2027</li>
-      <li><b>Cost:</b> R2,250 per learner, materials included</li>
-      <li><b>Decision needed:</b> Approval of one pilot group and a named safeguarding contact</li>
-    </ul>
-  </div>
+<section class="alt"><div class="wrap"><h2>WHAT WE EXAMINE</h2><div class="grid g3">
+<div class="card"><h3>Organisational Structure</h3><p>How the organisation is arranged, where responsibility sits, how authority operates and whether the structure supports its actual objectives.</p></div>
+<div class="card"><h3>Operational Function</h3><p>How work moves through the business, where processes break down, where dependencies create friction and what prevents consistent execution.</p></div>
+<div class="card"><h3>Leadership &amp; Decision-Making</h3><p>How decisions are made, communicated and implemented. Where authority is unclear, accountability is fragmented or management structures fail to translate intention into action.</p></div>
+<div class="card"><h3>People &amp; Organisational Behaviour</h3><p>How individuals, teams and departments interact. How incentives, expectations, communication and behavioural patterns influence organisational performance.</p></div>
+<div class="card"><h3>Business Systems &amp; Dependencies</h3><p>How processes, technology, resources and departments depend on one another. Where one weakness creates consequences elsewhere.</p></div>
+<div class="card"><h3>Growth &amp; Organisational Development</h3><p>Whether the organisation has the structures, capabilities, resources and management arrangements required to support its intended direction.</p></div>
+</div></div></section>
 
-  <!-- PROBLEM -->
-  <div class="card">
-    <span class="label">The Problem Your Teachers Already See —</span>
-    <p>Children who cannot name or settle big feelings find it hard to learn, and teachers are often left to manage that alone. Teachers describe anxious learners, emotions that spill into lessons, difficulty settling after transitions, and children who cannot say what is wrong. Many of these learners do not need a referral. They need skills, practised in a calm setting, that they can then use at their desk.</p>
-    <p>Talking-based support can be hard for these children. Making something with their hands lowers the pressure to speak, which is why this programme works through clay first and conversation second.</p>
-  </div>
+<section><div class="wrap"><h2>FROM UNDERSTANDING TO ACTION</h2><p>KINGLIS works across three connected dimensions.</p><div class="grid g3"><div class="card"><span class="num">01 — DIAGNOSIS</span><h3>Establishing what is actually happening.</h3><p>We investigate the available evidence, examine competing explanations, identify inconsistencies and trace the conditions producing the observed outcomes.</p></div><div class="card"><span class="num">02 — ORGANISATIONAL DESIGN</span><h3>Determining what needs to change.</h3><p>We translate findings into practical structural, operational and management requirements, identifying priorities, dependencies and the arrangements needed for improvement.</p></div><div class="card"><span class="num">03 — EXECUTION</span><h3>Moving from identified requirements to implementation.</h3><p>Where engaged to do so, we support or take responsibility for translating agreed changes into operational practice, establishing accountability and monitoring progress.</p></div></div><p><strong>The objective is not simply to understand an organisation. It is to help it function differently.</strong></p></div></section>
 
-  <!-- GAIN -->
-  <div id="gain" class="card">
-    <span class="label">What Learners Gain —</span>
-    <ul class="bullet">
-      <li><b>Emotional vocabulary:</b> words and shapes for feelings, and awareness of body signals</li>
-      <li><b>Calming skills:</b> breathing, pause-and-reset and sensory regulation they can use in class</li>
-      <li><b>A personal calm kit:</b> a tool each child builds and keeps</li>
-      <li><b>Confidence:</b> strengths-based projects focused on what they can do</li>
-      <li><b>Belonging:</b> SEN-informed adaptations so anxious, sensitive, neurodiverse and high-needs learners can take part without pressure to finish, explain or display work</li>
-    </ul>
-  </div>
+<section id="what-we-do" class="alt"><div class="wrap"><p class="eyebrow">What We Do</p><h2>Understanding the organisation beneath the organisation.</h2><p>KINGLIS works across business diagnosis, organisational intelligence, operational development and strategic execution. Our work is shaped by the actual problem rather than a predetermined consulting package.</p>
+<div class="grid g2">
+<div class="card"><span class="num">01</span><h3>Business &amp; Organisational Diagnosis</h3><p>When something isn't working and the cause is unclear. We conduct a structured examination of the business to understand its current operating reality.</p><ul><li>Examining existing organisational structure</li><li>Reviewing departmental responsibilities and reporting</li><li>Assessing leadership and management arrangements</li><li>Examining operational processes and workflows</li><li>Identifying duplication, gaps and conflicting responsibilities</li><li>Investigating performance issues and recurring failures</li><li>Examining decision-making and accountability</li><li>Identifying structural dependencies and operational risks</li><li>Comparing intended objectives with actual operating conditions</li></ul><p><strong>The outcome:</strong> A structured understanding of the organisation, its constraints, the causes of identified problems and the areas requiring attention.</p></div>
+<div class="card"><span class="num">02</span><h3>Organisational Intelligence</h3><p>Understanding the relationships and conditions shaping organisational behaviour. Organisations are interconnected systems.</p><ul><li>Formal and informal structures</li><li>Authority, ownership and accountability</li><li>Management behaviour and organisational dynamics</li><li>Communication and information flows</li><li>Incentives and competing priorities</li><li>Interdepartmental dependencies</li><li>Decision architecture</li><li>Relationship between structure and performance</li></ul><p><strong>The outcome:</strong> A clearer understanding of how the organisation actually works, including the less visible conditions influencing its performance.</p></div>
+<div class="card"><span class="num">03</span><h3>Operational Development</h3><p>Turning organisational understanding into functioning operations.</p><ul><li>Organisational design and restructuring</li><li>Departmental development</li><li>Role definition and job architecture</li><li>Reporting and escalation frameworks</li><li>Standard operating procedures</li><li>Workflow and process development</li><li>Operational controls</li><li>KPI and performance frameworks</li><li>Management and accountability systems</li><li>Operational planning and implementation</li></ul><p><strong>The outcome:</strong> Clearer structures, defined responsibilities and operating arrangements that support consistent execution.</p></div>
+<div class="card"><span class="num">04</span><h3>Executive &amp; Management Support</h3><p>Providing founders and executives with an informed operational perspective.</p><ul><li>Business and operational assessments</li><li>Executive decision support</li><li>Management and departmental assessments</li><li>Strategic implementation planning</li><li>Organisational risk identification</li><li>Management reporting frameworks</li><li>Leadership and accountability structures</li><li>Operational performance reviews</li></ul><p><strong>The outcome:</strong> Better-informed decisions supported by a clearer understanding of organisational realities.</p></div>
+<div class="card"><span class="num">05</span><h3>Business Establishment &amp; Scaling</h3><p>Building the organisational foundations required for growth.</p><ul><li>Pre-launch organisational assessment</li><li>Business operating model development</li><li>Initial organisational structure</li><li>Recruitment planning and role definition</li><li>Supplier and partner coordination</li><li>Operational infrastructure</li><li>Departmental establishment</li><li>Management systems</li><li>Launch-readiness assessment</li><li>Growth and expansion planning</li></ul><p><strong>The outcome:</strong> An organisational foundation designed around the actual requirements of the business.</p></div>
+<div class="card"><span class="num">06</span><h3>Organisational Knowledge &amp; Structural Clarity</h3><p>Making critical organisational knowledge visible and usable.</p><ul><li>Documenting operational knowledge</li><li>Mapping business processes</li><li>Establishing procedural frameworks</li><li>Clarifying decision rights</li><li>Structuring institutional knowledge</li><li>Identifying knowledge dependencies</li><li>Reducing reliance on individual memory</li></ul><p><strong>The outcome:</strong> Greater organisational continuity, clarity and operational independence.</p></div>
+</div></div></section>
 
-  <!-- SIX WEEKS -->
-  <div id="weeks" class="card">
-    <span class="label">The Six Weeks: Term 1 Foundations —</span>
-    <p>Foundations is the first programme in a termly series. Each later term is a new six-week programme that builds on it, so learners continue to grow and nobody repeats what they have done. Every session follows the same predictable rhythm: welcome and feelings check-in, creative invitation, making time, optional reflection and close.</p>
-    <table class="table">
-      <tr><th>Week</th><th>Focus</th><th>Learners make and practise</th></tr>
-      <tr><td>1</td><td>Safety and belonging</td><td>My Safe Hands in clay, feeling colours, five-finger breathing</td></tr>
-      <tr><td>2</td><td>Naming feelings</td><td>Clay emotion symbols for happy, worried and calm; where do I feel it in my body?</td></tr>
-      <tr><td>3</td><td>Calm and control</td><td>Calm Kit pinch pot, a sculpted pause button, sensory regulation menu</td></tr>
-      <tr><td>4</td><td>Safe place and trusted people</td><td>Safe Place sculpture and Support Network figures</td></tr>
-      <tr><td>5</td><td>Strengths and problem-solving</td><td>Strength Shields and Bridge Builders (from worry to calm)</td></tr>
-      <tr><td>6</td><td>Resilience and celebration</td><td>Resilience Pathway, My Next Steps token, celebration and certificate</td></tr>
-    </table>
-  </div>
+<section id="approach"><div class="wrap"><p class="eyebrow">The Kinglis Method</p><h2>Before changing anything, understand what is producing it.</h2><p>KINGLIS does not begin with a predetermined solution. We begin with the problem, the available evidence and the organisation in which it exists.</p><div class="grid g2"><div class="step"><span class="num">01 — OBSERVE</span><h3>What is actually happening?</h3><p>We establish the presenting problem and distinguish observable facts from assumptions, interpretations and reported experiences. We examine what is happening, where, who is affected and how long the issue has existed.</p></div><div class="step"><span class="num">02 — INVESTIGATE</span><h3>What is producing the outcome?</h3><p>We examine the organisation beyond the immediate problem. Reviewing documentation, interviewing relevant people, examining workflows, assessing outputs and tracing relationships between functions. We test competing explanations rather than accepting the first plausible answer.</p></div><div class="step"><span class="num">03 — TRACE</span><h3>Where does the problem originate?</h3><p>We identify the structural, operational, behavioural and decision-making conditions contributing to the situation. We examine dependencies, feedback loops, authority, incentives and unintended consequences.</p></div><div class="step"><span class="num">04 — DESIGN</span><h3>What needs to change?</h3><p>We translate findings into practical requirements. We establish priorities, identify dependencies, consider implementation constraints and determine what changes are necessary. Recommendations must correspond to the evidence.</p></div><div class="step"><span class="num">05 — IMPLEMENT</span><h3>How does the organisation move forward?</h3><p>Where implementation is included, we help translate agreed changes into practice — new structures, clarified responsibilities, processes, controls and monitoring. We distinguish between what has been recommended, agreed and actually implemented.</p></div></div></div></section>
 
-  <!-- EVIDENCE -->
-  <div class="card">
-    <span class="label">How We Will Know It Is Working —</span>
-    <p>The pilot is designed to be judged on evidence, not promises. Before and after the six weeks we will gather:</p>
-    <ol>
-      <li>Attendance and participation across all sessions</li>
-      <li>A short teacher observation checklist (settling after transitions, use of coping language, willingness to join in), completed in Week 1 and Week 6</li>
-      <li>Learner feedback in age-appropriate form (faces scale or simple choices)</li>
-      <li>Access adjustments used, so the school sees what inclusion looked like in practice</li>
-    </ol>
-    <p class="small">You receive a one-page programme summary after Week 6. Results are reported at group level only, with no individual clinical reports.</p>
-  </div>
+<section id="engagements" class="alt"><div class="wrap"><p class="eyebrow">Engagements</p><h2>Different problems require different levels of involvement.</h2><p>KINGLIS does not assume that every organisation needs a complete restructuring or a long-term consulting arrangement. Scope is determined by the nature, complexity and requirements of the situation.</p><div class="grid g2">
+<div class="card"><h3>THE BUSINESS X-RAY</h3><p><strong>A structured examination of the organisation.</strong> For founders, executives and owners who need to understand how their organisation actually functions.</p><p>Areas: Leadership, structure, departmental responsibilities, operational processes, communication, decision-making, performance, commercial dependencies, constraints and risks.</p><p><strong>Deliverables may include:</strong> Organisational diagnostic, structural assessment, identified problem areas, gaps, prioritised findings, recommended interventions, implementation priorities.</p></div>
+<div class="card"><h3>TARGETED DIAGNOSTIC</h3><p><strong>When a particular problem needs investigating.</strong> For organisations experiencing a specific issue that has resisted previous attempts at resolution.</p><p>We investigate the problem, examine evidence, test possible explanations and establish the conditions contributing to it. Scope is determined by the problem, not a standardised template.</p><p><strong>The result:</strong> A clear account of what is happening, why it may be happening and what requires attention.</p></div>
+<div class="card"><h3>ORGANISATIONAL DEVELOPMENT</h3><p><strong>When the organisation needs to change how it functions.</strong></p><p>For businesses requiring new structures, clearer management arrangements, operational improvements or restructuring. May include organisational design, departmental development, workflow improvement, accountability frameworks and management systems.</p><p><strong>The result:</strong> A practical organisational development framework aligned with business requirements.</p></div>
+<div class="card"><h3>EXECUTIVE OPERATIONAL PARTNERSHIP</h3><p><strong>When leadership needs someone to take responsibility for moving things forward.</strong></p><p>Depending on mandate, KINGLIS can provide ongoing operational leadership and implementation support — coordinating management, establishing priorities, managing recruitment, developing operating systems, coordinating suppliers, establishing reporting, addressing problems, monitoring delivery.</p><p>Precise scope, authority and responsibilities are established before commencement.</p><p><strong>The result:</strong> Defined operational ownership and structured execution aligned with the organisation's objectives.</p></div>
+</div></div></section>
 
-  <!-- SAFEGUARDING -->
-  <div class="card">
-    <span class="label">Safeguarding, Consent and Scope —</span>
-    <p><b>Before launch, agreed in writing:</b> a named safeguarding contact, staff supervision arrangements, emergency response, incident documentation, and a referral pathway to the school counsellor or a named HPCSA-registered psychologist.</p>
-    <p><b>Consent and privacy:</b> written parent or guardian consent and age-appropriate learner assent; plain-language information sheet; withdrawal at any time; no photographs of artwork without separate permission; POPIA-compliant secure storage; information shared only with consent or where safeguarding or legal duties apply.</p>
-    <p><b>Participation:</b> learners may observe, pause, choose an alternative activity or opt out. Nothing has to be finished, explained or displayed.</p>
-    <p><b>What this is, and is not:</b> art-based psychosocial wellness support that complements your pastoral, counselling and learner-support structures. It is not diagnosis, assessment, psychotherapy, counselling, hypnosis or HPCSA arts therapy, and it does not replace psychological services. Artwork is creative expression only and is never interpreted as diagnostic evidence.</p>
-  </div>
+<section id="about"><div class="wrap"><p class="eyebrow">About Kinglis</p><h2>A different way of looking at organisations.</h2><p>KINGLIS was developed around a simple observation: The explanation for what is happening inside an organisation is not always the explanation people initially believe.</p><p>Businesses are complex arrangements of people, decisions, processes, incentives, relationships and dependencies. When something goes wrong, the immediate response is often to intervene where the problem becomes visible. But organisational problems do not always originate where they appear.</p><div class="grid g2"><div class="card"><h3>THE THINKING</h3><p>We approach organisations as interconnected systems rather than collections of independent departments. We distinguish observation from interpretation, evidence from assumption and symptoms from contributing causes. We question explanations that do not fully account for the available information. We consider second-order effects, unintended consequences and the possibility that an intervention in one area may create difficulties somewhere else.</p></div><div class="card"><h3>THE EXPERIENCE</h3><p>KINGLIS is led by Kaylee-Jane Inglis, whose professional experience spans business operations, organisational development, international management coordination, recruitment, compliance, risk management and business establishment. Her experience includes coordinating operations across multiple countries, working between executive leadership and country-level management, supporting organisational development and managing operational priorities across different business environments.</p><p>Her approach combines structural inquiry with practical operational experience.</p></div></div><p style="margin-top:18px"><strong>THE PRINCIPLE:</strong> A solution is only as sound as the understanding on which it is based. We do not assume that the most visible problem is the most important one. We do not confuse activity with progress. We do not mistake documentation for implementation. And we do not treat recommendations as completed outcomes.</p><p><strong>Understanding precedes change.</strong></p></div></section>
 
-<!-- WHO - 2 PICS + BIO UNDERNEATH - FIXED -->
-<div class="card" style="padding:0; overflow:hidden;">
-  <!-- 2 IMAGES TOP -->
-  <div class="founder-photos">
-    <figure>
-      <img src="assets/founder/kaylee.jpg" alt="Kaylee-Jane working with learners - clay in action" loading="lazy">
-    </figure>
-    <figure>
-      <img src="assets/founder/kaylee2.jpg" alt="Kaylee guiding small group - clay first" loading="lazy">
-    </figure>
-  </div>
-  <!-- BIO TEXT UNDERNEATH -->
-  <div style="padding:32px;">
-    <span class="label">Who Delivers It —</span>
-    <h3 style="margin:8px 0 6px; font-size:28px;">Kaylee-Jane Inglis, Founder</h3>
-    <p style="font-size:15px; margin:0 0 16px; color:var(--ink-soft); font-style:italic;">I lead every group personally.</p>
-    
-    <p class="small" style="line-height:1.8; font-size:13.5px;">
-      Bachelor of Psychology (UKZN, 2017)<br>
-      SEN qualified (UK)<br>
-      Years of therapeutic art-based and equine-assisted work in the UK, mostly with children with special needs<br>
-      SAMHA registered practitioner <span style="color:var(--ink-soft);">(private body, not HPCSA registration)</span><br><br>
-      Based in Ballito and KwaDukuza, I design each programme around one principle: <b>clay first, conversation second.</b> It lets anxious and sensitive learners take part fully, without pressure to perform, explain or share.<br><br>
-      <span style="color:var(--ink-soft);">I supply all materials and manage every session, so your staff carry minimal workload. Police clearance and public liability insurance available on request.</span>
-    </p>
-
-    <div style="margin-top:24px; padding-top:20px; border-top:1px solid var(--line);">
-      <span class="label" style="margin-bottom:8px;">How We Make It Easy —</span>
-      <p class="small" style="margin:0;"><b>KINGLIS:</b> all materials, consent & assent, screening, registers, safeguarding escalation, programme report.</p>
-      <p class="small" style="margin:8px 0 0;"><b>School:</b> venue with tables & handwashing, safeguarding contact + referral pathway, group identification, timetable, family comms. Teacher/aide for groups above 8.</p>
-    </div>
-  </div>
-</div>
-
-<style>
-  .founder-photos{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:0;
-    background:var(--ground-alt);
-    border-bottom:1px solid var(--line);
-  }
-  .founder-photos figure{
-    margin:0;
-    aspect-ratio:4/3;
-    overflow:hidden;
-    background:#e9e6e0;
-  }
-  .founder-photos img{
-    width:100%; height:100%; object-fit:cover; display:block;
-    transition:transform .6s ease; filter:grayscale(8%) contrast(1.02);
-  }
-  .founder-photos figure:hover img{transform:scale(1.03)}
-  .founder-photos figure:first-child{border-right:1px solid var(--line);}
-  @media(max-width:900px){
-    .founder-photos{grid-template-columns:1fr;}
-    .founder-photos figure{aspect-ratio:16/11;}
-    .founder-photos figure:first-child{border-right:0; border-bottom:1px solid var(--line);}
-  }
-</style>
-  <!-- mobile stack -->
-  <style>
-    @media(max-width:900px){
-      .card div[style*="grid-template-columns: 380px 1fr"]{grid-template-columns:1fr !important}
-      .card div[style*="grid-template-columns: 380px 1fr"] img{height:420px !important}
-    }
-  </style>
-
-  <!-- INVESTMENT - PRICING LAST -->
-  <div id="investment" class="card">
-    <span class="label">Investment —</span>
-    <h2>Pilot (Term 1 2027): Six-week programme, materials included.</h2>
-    <p>Groups of 8 to 10. A group runs once 8 learners are enrolled.</p>
-    <p><b>How fees are paid:</b> KINGLIS invoices parents directly (the school only distributes the forms), or fees are collected through a school support fee. Any school admin fee is added by the school, not by KINGLIS.</p>
-    <p><b>Two groups, one morning:</b> where a school wants both age bands, we run them back-to-back on the same morning (for example Grades 1-3 at 08:30 and Grades 4-7 at 10:00). Afterschool sessions are also available.</p>
-    <p>If the school funds directly: a flat rate per group is available on request.</p>
-    <p class="small">Terms: 50% secures a place, with the balance due in Week 3. Fees are inclusive; KINGLIS is not currently VAT registered. Travel is included for Ballito, Salt Rock, Umhlali and Sheffield; AA rate applies beyond.</p>
-    <a class="btn" href="mailto:hello@kinglis.com?subject=Pilot Approval — KINGLIS Ballito">Approve Pilot Group →</a>
-  </div>
-
-  <!-- NEXT STEPS -->
-  <div id="contact" class="card">
-    <span class="label">Next Steps —</span>
-    <ol>
-      <li>Discovery conversation: 20 minutes to confirm the learner group and timetable.</li>
-      <li>Safeguarding set-up: agree the contact and referral pathway in writing</li>
-      <li>Family communication: school sends the information sheet and consent form</li>
-      <li>Term 1 pilot begins: six weekly sessions</li>
-      <li>Review: one-page summary and a joint decision on continuing</li>
-    </ol>
-    <p><b>Contact:</b> 061 975 7042 | hello@kinglis.com | www.kinglis.com</p>
-    <p class="small">Proposal for discussion. No obligation implied.</p>
-  </div>
-
-  <div class="divider"></div>
-  <p class="small">KINGLIS Art-Based Psychosocial Wellness Programme for Learners. Confidential School Proposal Pack. Offers art-based psychosocial wellness support and does not provide diagnosis, assessment, psychotherapy, counselling. Artwork is not diagnostic evidence.</p>
-</div>
+<section id="contact" class="alt"><div class="wrap"><p class="eyebrow">Contact</p><h2>Something isn't adding up?</h2><p>You may have a business that is growing but struggling to keep up with its own complexity. A team that isn't performing as expected. A management structure that no longer works. A recurring problem that nobody seems able to resolve. Or perhaps you simply know that something isn't functioning as it should, but cannot yet identify why.</p><p>You don't need to arrive with a perfectly defined problem. Start with what you are observing. We can establish whether KINGLIS is the right fit and what kind of engagement would be appropriate.</p><p><strong>All initial enquiries are treated confidentially.</strong></p><h3>Start a conversation.</h3>
+<!-- TO CONNECT FORM: replace action with your Formspree / Netlify / email endpoint -->
+<form action="mailto:hello@kinglis.com" method="post" enctype="text/plain"><label>Name<input name="name" required></label><label>Organisation<input name="organisation"></label><label>Position<input name="position"></label><label>Email<input type="email" name="email" required></label><label>What is happening?<textarea name="what-is-happening" rows="4"></textarea></label><label>What would you like to understand or change?<textarea name="what-to-change" rows="4"></textarea></label><button class="btn" type="submit">Submit Enquiry</button></form><p style="margin-top:16px">Alternatively: <a href="mailto:hello@kinglis.com"><strong>hello@kinglis.com</strong></a></p></div></section>
+</main>
+<footer><div class="wrap"><div style="font-weight:900;letter-spacing:.22em;font-size:22px">KINGLIS</div><p>Organisational Intelligence.<br>Seeing what is happening. Understanding why. Determining what needs to change.</p><p><strong>Understanding precedes change.</strong></p></div></footer>
 </body>
 </html>
+
