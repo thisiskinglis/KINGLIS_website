@@ -30,50 +30,20 @@ ul{padding-left:20px}li{margin:6px 0}
 .step{padding:22px 0;border-top:1px solid var(--ink)}
 form{display:grid;gap:12px;max-width:720px}input,textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fffdf8}label{font-weight:700;font-size:13px;font-family:Arial,sans-serif}
 footer{padding:48px 0 30px;border-top:1px solid var(--line);text-align:center;background:#efe7d8}
+.kj-card{display:flex;gap:24px;align-items:center;background:#fdfaf3;border:1px solid #ddd5c3;border-radius:6px;padding:24px;margin:28px 0 8px}
+.kj-card img{width:140px;height:140px;object-fit:cover;border-radius:50%;border:1px solid #ddd5c3;flex-shrink:0;background:#efe7d8}
+.kj-card h3{margin:0 0 4px;font-size:22px;font-weight:400}
+.kj-card .kj-role{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8a4b2e;font-weight:700;margin:0 0 10px}
+.kj-card p{margin:0;font-size:15.5px;line-height:1.6;color:#2e2a24}
+.kj-card em{color:#8a4b2e}
 @media(max-width:760px){.g2,.g3{grid-template-columns:1fr}nav{display:none}.hero{padding-top:36px}}
+@media(max-width:600px){.kj-card{flex-direction:column;text-align:center}.kj-card img{width:120px;height:120px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav"><div class="logo">KINGLIS<small>ORGANISATIONAL INTELLIGENCE</small></div><nav><a href="#home">Home</a><a href="#what-we-do">What We Do</a><a href="#approach">Our Approach</a><a href="#engagements">Engagements</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">Discuss a Challenge</a></div></header>
 <main>
 <section id="home" style="border-top:0"><div class="wrap hero"><p class="eyebrow">KINGLIS · Organisational Intelligence &amp; Strategic Business Diagnosis</p><h1>Understanding<br>Precedes <em>change.</em></h1><p style="font-size:26px;margin:0 0 14px">Something doesn't make sense? Bring it to us.</p><p class="lead"><strong>Understanding precedes change.</strong></p><p class="lead">We investigate what is happening inside organisations, identify what is producing the problem, and determine what needs to change. Sometimes the problem is obvious. The cause isn't.</p><p>A business may be experiencing persistent operational difficulties, declining performance, internal friction, stalled growth or decisions that never seem to produce the intended results. The immediate explanation may sound convincing. The solutions may even appear obvious. But what if the problem is somewhere else entirely?</p><p>A people problem may actually be structural. An operational failure may originate in unclear authority. A performance issue may be the consequence of competing priorities, broken dependencies or decisions made much earlier.</p><p><strong>KINGLIS looks beyond the visible problem.</strong> We examine how the organisation actually functions: its people, structures, processes, relationships, decision-making, incentives and operating conditions. We establish what is happening, why it is happening and what needs to change.</p><p>Not assumptions. Not surface-level recommendations. An informed understanding of the organisation and the conditions shaping its performance.</p><p><a class="btn" href="#contact">Discuss an Organisational Challenge</a> <a class="btn outline" href="#what-we-do">Explore What We Do</a></p></div></section>
-
-<!-- KINGLIS FOUNDER CARD - paste in About, before THE PRINCIPLE -->
-<style>
-.kj-card{
-  display:flex; gap:24px; align-items:center;
-  background:#fdfaf3; border:1px solid #ddd5c3;
-  border-radius:6px; padding:24px; margin:28px 0 8px;
-}
-.kj-card img{
-  width:140px; height:140px; object-fit:cover;
-  border-radius:50%; border:1px solid #ddd5c3;
-  flex-shrink:0; background:#efe7d8;
-}
-.kj-card h3{ margin:0 0 4px; font-size:22px; font-weight:400; }
-.kj-card .kj-role{
-  font-family:Arial,sans-serif; font-size:11px;
-  letter-spacing:.18em; text-transform:uppercase;
-  color:#8a4b2e; font-weight:700; margin:0 0 10px;
-}
-.kj-card p{ margin:0; font-size:15.5px; line-height:1.6; color:#2e2a24; }
-.kj-card em{ color:#8a4b2e; }
-@media(max-width:600px){
-  .kj-card{ flex-direction:column; text-align:center; }
-  .kj-card img{ width:120px; height:120px; }
-}
-</style>
-
-<div class="kj-card">
-  <img src="assets/kj.png" alt="Kaylee-Jane Inglis, Founder of KINGLIS">
-  <div>
-    <h3>Kaylee-Jane Inglis</h3>
-    <p class="kj-role">Founder — KINGLIS</p>
-    <p>Operations and organisational development, across multiple countries. Works between executive leadership and country-level management to establish what is happening, why, and what needs to change.</p>
-    <p style="margin-top:8px;"><em>Understanding precedes change.</em></p>
-  </div>
-</div>
-<!-- END KINGLIS FOUNDER CARD -->
 
 <section><div class="wrap"><h2>THE PROBLEM ISN'T ALWAYS WHERE YOU THINK IT IS.</h2><div class="grid g2"><div><p>Organisations frequently attempt to solve problems at the level where they become visible.</p><ul><li>A department underperforms, so management replaces its people.</li><li>Communication breaks down, so another reporting process is introduced.</li><li>Growth stalls, so more sales activity is demanded.</li><li>Decisions aren't implemented, so additional oversight is imposed.</li></ul></div><div><p>Sometimes these interventions are appropriate. Sometimes they reinforce the very conditions producing the problem.</p><p>KINGLIS investigates the relationship between the visible outcome and the underlying organisational conditions. Because correcting a symptom without understanding its cause can create another problem somewhere else.</p></div></div></div></section>
 
@@ -107,12 +77,21 @@ footer{padding:48px 0 30px;border-top:1px solid var(--line);text-align:center;ba
 <div class="card"><h3>EXECUTIVE OPERATIONAL PARTNERSHIP</h3><p><strong>When leadership needs someone to take responsibility for moving things forward.</strong></p><p>Depending on mandate, KINGLIS can provide ongoing operational leadership and implementation support — coordinating management, establishing priorities, managing recruitment, developing operating systems, coordinating suppliers, establishing reporting, addressing problems, monitoring delivery.</p><p>Precise scope, authority and responsibilities are established before commencement.</p><p><strong>The result:</strong> Defined operational ownership and structured execution aligned with the organisation's objectives.</p></div>
 </div></div></section>
 
-<section id="about"><div class="wrap"><p class="eyebrow">About Kinglis</p><h2>A different way of looking at organisations.</h2><p>KINGLIS was developed around a simple observation: The explanation for what is happening inside an organisation is not always the explanation people initially believe.</p><p>Businesses are complex arrangements of people, decisions, processes, incentives, relationships and dependencies. When something goes wrong, the immediate response is often to intervene where the problem becomes visible. But organisational problems do not always originate where they appear.</p><div class="grid g2"><div class="card"><h3>THE THINKING</h3><p>We approach organisations as interconnected systems rather than collections of independent departments. We distinguish observation from interpretation, evidence from assumption and symptoms from contributing causes. We question explanations that do not fully account for the available information. We consider second-order effects, unintended consequences and the possibility that an intervention in one area may create difficulties somewhere else.</p></div><div class="card"><h3>THE EXPERIENCE</h3><p>KINGLIS is led by Kaylee-Jane Inglis, whose professional experience spans business operations, organisational development, international management coordination, recruitment, compliance, risk management and business establishment. Her experience includes coordinating operations across multiple countries, working between executive leadership and country-level management, supporting organisational development and managing operational priorities across different business environments.</p><p>Her approach combines structural inquiry with practical operational experience.</p></div></div><p style="margin-top:18px"><strong>THE PRINCIPLE:</strong> A solution is only as sound as the understanding on which it is based. We do not assume that the most visible problem is the most important one. We do not confuse activity with progress. We do not mistake documentation for implementation. And we do not treat recommendations as completed outcomes.</p><p><strong>Understanding precedes change.</strong></p></div></section>
+<section id="about"><div class="wrap"><p class="eyebrow">About Kinglis</p><h2>A different way of looking at organisations.</h2><p>KINGLIS was developed around a simple observation: The explanation for what is happening inside an organisation is not always the explanation people initially believe.</p><p>Businesses are complex arrangements of people, decisions, processes, incentives, relationships and dependencies. When something goes wrong, the immediate response is often to intervene where the problem becomes visible. But organisational problems do not always originate where they appear.</p><div class="grid g2"><div class="card"><h3>THE THINKING</h3><p>We approach organisations as interconnected systems rather than collections of independent departments. We distinguish observation from interpretation, evidence from assumption and symptoms from contributing causes. We question explanations that do not fully account for the available information. We consider second-order effects, unintended consequences and the possibility that an intervention in one area may create difficulties somewhere else.</p></div><div class="card"><h3>THE EXPERIENCE</h3><p>KINGLIS is led by Kaylee-Jane Inglis, whose professional experience spans business operations, organisational development, international management coordination, recruitment, compliance, risk management and business establishment. Her experience includes coordinating operations across multiple countries, working between executive leadership and country-level management, supporting organisational development and managing operational priorities across different business environments.</p><p>Her approach combines structural inquiry with practical operational experience.</p></div></div><div class="kj-card">
+  <img src="assets/kj.png" alt="Kaylee-Jane Inglis, Founder of KINGLIS">
+  <div>
+    <h3>Kaylee-Jane Inglis</h3>
+    <p class="kj-role">Founder — KINGLIS</p>
+    <p>Operations and organisational development, across multiple countries. Works between executive leadership and country-level management to establish what is happening, why, and what needs to change.</p>
+    <p style="margin-top:8px;"><em>Understanding precedes change.</em></p>
+  </div>
+</div>
+<p style="margin-top:18px"><strong>THE PRINCIPLE:</strong> A solution is only as sound as the understanding on which it is based. We do not assume that the most visible problem is the most important one. We do not confuse activity with progress. We do not mistake documentation for implementation. And we do not treat recommendations as completed outcomes.</p><p><strong>Understanding precedes change.</strong></p></div></section>
 
 <section id="contact" class="alt"><div class="wrap"><p class="eyebrow">Contact</p><h2>Something isn't adding up?</h2><p>You may have a business that is growing but struggling to keep up with its own complexity. A team that isn't performing as expected. A management structure that no longer works. A recurring problem that nobody seems able to resolve. Or perhaps you simply know that something isn't functioning as it should, but cannot yet identify why.</p><p>You don't need to arrive with a perfectly defined problem. Start with what you are observing. We can establish whether KINGLIS is the right fit and what kind of engagement would be appropriate.</p><p><strong>All initial enquiries are treated confidentially.</strong></p><h3>Start a conversation.</h3>
 <!-- TO CONNECT FORM: replace action with your Formspree / Netlify / email endpoint -->
 <form action="mailto:hello@kinglis.com" method="post" enctype="text/plain"><label>Name<input name="name" required></label><label>Organisation<input name="organisation"></label><label>Position<input name="position"></label><label>Email<input type="email" name="email" required></label><label>What is happening?<textarea name="what-is-happening" rows="4"></textarea></label><label>What would you like to understand or change?<textarea name="what-to-change" rows="4"></textarea></label><button class="btn" type="submit">Submit Enquiry</button></form><p style="margin-top:16px">Alternatively: <a href="mailto:hello@kinglis.com"><strong>hello@kinglis.com</strong></a></p></div></section>
 </main>
-<footer><div class="wrap"><div style="font-weight:900;letter-spacing:.22em;font-size:22px">KINGLIS</div><p>Organisational Intelligence.<br>Seeing what is happening. Understanding why. Determining what needs to change.</p><p><strong>Understanding precedes change.</strong></p></div></footer>
+<footer><div class="wrap"><div style="font-weight:400;letter-spacing:.28em;font-size:22px">KINGLIS</div><p>Organisational Intelligence.<br>Seeing what is happening. Understanding why. Determining what needs to change.</p><p><strong>Understanding precedes change.</strong></p></div></footer>
 </body>
 </html>
